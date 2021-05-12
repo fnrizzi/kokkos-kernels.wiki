@@ -1,6 +1,7 @@
 
 * Tpetra::BlockCrsMatrix 
   - it has Mat-Vec product implemented with Kokkos
+     - [Code](https://github.com/trilinos/Trilinos/blob/master/packages/tpetra/core/src/Tpetra_BlockCrsMatrix_def.hpp) Lines 539-571
   - the blocks are square
   - the number of rows (and columns) is provided by the graph (so it does not include the block size)
 * [Ginkgo Library](https://ginkgo-project.github.io)
